@@ -4,7 +4,7 @@ The **model_railroading** addon for [Leah](https://github.com/bmasters-dev/leah-
 leah --install-addon https://github.com/bmasters-dev/model-railroading
 ```
 
-These pages are for version 0.12.0. Leah's own language is in the [Leah Language Reference](https://github.com/bmasters-dev/leah-language/wiki/Home).
+These pages are for version 0.13.0. Leah's own language is in the [Leah Language Reference](https://github.com/bmasters-dev/leah-language/wiki/Home).
 
 ## Start here
 
@@ -23,5 +23,6 @@ These pages are for version 0.12.0. Leah's own language is in the [Leah Language
 - [decoder_definition](decoder_definition): A decoder's settings by name.
 - [decoder_programmer](decoder_programmer): Reads and writes a whole decoder by its settings' names, as a [decoder_definition](decoder_definition) gives them.
 - [locomotive](locomotive): A train on a [dcc_base](dcc_base), by its decoder's DCC address.
+- [phone_throttle_server](phone_throttle_server): A server that lets phone throttle apps drive the locomotives on a [dcc_base](dcc_base) over the local network.
 - [roster](roster): A record of each of your locomotives, kept in a file.
 - [roster_entry](roster_entry): One locomotive's record in a [roster](roster).

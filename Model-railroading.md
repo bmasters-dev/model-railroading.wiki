@@ -68,6 +68,7 @@ The motor shield's **B** screws are the **programming track**: a piece of track 
 | [consist](consist) | Several locomotives run as one train: by Leah, or by the decoders' own consist address |
 | [roster](roster) | A record of each locomotive, kept in a file |
 | [roster_entry](roster_entry) | One locomotive's record: its names, address, decoder settings, function labels, and more |
+| [phone_throttle_server](phone_throttle_server) | Phone throttle apps that work with WiThrottle (Engine Driver, WiThrottle) driving the locomotives over the Wi-Fi |
 | [Decoder functions](Decoder-functions) | A decoder's maker, its configuration (CV 29) by name, and its definitions |
 | [DCC board functions](DCC-board-functions) | The boards plugged in, and loading Leah's programs onto them |
 | [dcc_program_job](dcc_program_job) | A program being loaded onto a board |
@@ -84,6 +85,8 @@ The example app `gamepad_throttle.leah` drives a locomotive with a game pad: the
 
 The example app `decoder_workshop.leah` shows every setting of a decoder by name, reads and writes them, and keeps them in the roster.
 
+The example app `phone_server.leah` lets phones drive the locomotives: phone throttle apps that work with WiThrottle, such as Engine Driver, list it by its name on the Wi-Fi. It shows the phones connected and how many locomotives each holds, switches the track power, has two turnouts the phones can throw too, and starts a fast clock the phones show.
+
 ## See also
 
-[Addons](https://github.com/bmasters-dev/leah-language/wiki/Addons), [dcc_base](dcc_base), [locomotive](locomotive), [decoder_definition](decoder_definition), [decoder_programmer](decoder_programmer), [consist](consist), [roster](roster), [roster_entry](roster_entry), [Decoder functions](Decoder-functions), [DCC board functions](DCC-board-functions), [dcc_program_job](dcc_program_job)
+[Addons](https://github.com/bmasters-dev/leah-language/wiki/Addons), [dcc_base](dcc_base), [locomotive](locomotive), [decoder_definition](decoder_definition), [decoder_programmer](decoder_programmer), [consist](consist), [roster](roster), [roster_entry](roster_entry), [phone_throttle_server](phone_throttle_server), [Decoder functions](Decoder-functions), [DCC board functions](DCC-board-functions), [dcc_program_job](dcc_program_job)
